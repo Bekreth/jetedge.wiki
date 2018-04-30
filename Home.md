@@ -47,4 +47,5 @@ PojoGenerator businessGenerator = new PojoGeneratorBuilder<>(Business.class)
   .andLimitField("stupidFieldThatDoesn'tLikeToBehave", new LimiterThatHandlesStupidFields())
   .build;
 ```
-
+## How do I go about reading this amazing Wiki you've made?
+That's kind'a up to you.  I've been as thorough as I deemed necessary here to make this comprehensive and easy to understand.  This page contains the basics, and most of the other pages are just going to rephrase what is already in the Javadocs.  This wiki mostly functions as a condensed checklist of features, so look over whatever you think you need to know to generate the data that you need.
