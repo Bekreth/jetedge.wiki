@@ -35,6 +35,7 @@ Now when our POJO generator builds, it will create a data generator that specifi
 
 ## Hold up, your thing didn't work!
 **_sigh..._**
+
 I am sad to say that this does breakdown occasionally. Because of the recursive nature of analysis that Jetedge uses, it is possible for it to fall into confused and infinite cycling.  This tends to happen on classes in the base `java` package (as many of these are highly interconnected and dependent) but it can happen whenever your POJO starts to due more than JUST contain state information.  The easiest way to alleviate these types of failures is to ignore or prepopulate a field with your own limiter rule in order to short-circuit Jetedge's attempts to discover the tree of class dependencies.
 ```
 PojoGenerator businessGenerator = new PojoGeneratorBuilder<>(Business.class)
