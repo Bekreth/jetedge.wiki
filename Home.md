@@ -48,4 +48,4 @@ PojoGenerator businessGenerator = new PojoGeneratorBuilder<>(Business.class)
   .build;
 ```
 ## How do I go about reading this amazing Wiki you've made?
-That's kind'a up to you.  I've been as thorough as I deemed necessary here to make this comprehensive and easy to understand.  This page contains the basics, and most of the other pages are just going to rephrase what is already in the Javadocs.  This wiki mostly functions as a condensed checklist of features, so look over whatever you think you need to know to generate the data that you need.
+That's kind'a up to you.  I've been as thorough as I deemed necessary here to make this comprehensive and easy to understand.  This page contains the basics, and most of the other pages are just going to rephrase what is already in the Javadocs.  This wiki mostly functions as a condensed checklist of features; it generally won't have coding examples as they are covered quite well in unit tests and Javadocs throughout the project.
